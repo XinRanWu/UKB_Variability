@@ -1,0 +1,29 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python / R / MATLAB caches
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+
+# Large data, imaging, and binary outputs (never commit UKB participant data)
+*.mat
+*.nii
+*.nii.gz
+*.gz
+*.zip
+*.tar
+*.psd
+*.docx
+*.xlsx
+*.pdf
+*.png
+*.svg
+results/
+results_pipeline/
+data/
