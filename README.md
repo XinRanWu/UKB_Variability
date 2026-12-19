@@ -4,7 +4,7 @@ Analysis and visualization code for:
 
 > **Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults**
 >
-> Zeyu Cheng\*, Jie Zhang, \*, Zhaowen Liu\*, Zhengxu Lian, Songjun Peng, Ruohan Zhang, Nanyu Kuang, Yu Liu, Jianfeng Feng, Xinran Wu†
+> Zeyu Cheng\*, Jie Zhang\*, Zhaowen Liu\*, Zhengxu Lian, Songjun Peng, Ruohan Zhang, Nanyu Kuang, Yu Liu, Jianfeng Feng, Xinran Wu†
 
 ---
 
