@@ -6,8 +6,9 @@ Analysis and visualization code for:
 >
 > Zeyu Cheng\*, Jie Zhang\*, Zhaowen Liu\*, Zhengxu Lian, Songjun Peng, Ruohan Zhang, Nanyu Kuang, Yu Liu, Jianfeng Feng, Xinran Wu†
 
-DOI: 10.64898/2026.12.18.775136 (BioRXiv)
 ---
+
+DOI: 10.64898/2026.12.18.775136 (BioRXiv)
 
 ## Overview
 
